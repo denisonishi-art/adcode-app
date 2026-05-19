@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-05-19T02:52:17.322Z",
+  "mode": "headless",
+  "workerType": "audit",
+  "model": "haiku",
+  "durationMs": 3023,
+  "executionId": "audit_1779159134299_g51fs7",
+  "success": false,
+  "findings": {
+    "parseError": true,
+    "rawOutput": "Not logged in · Please run /login\n"
+  },
+  "rawOutputPreview": "Not logged in · Please run /login\n",
+  "rawOutputLength": 34
+}

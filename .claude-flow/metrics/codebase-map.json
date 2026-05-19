@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-05-19T02:50:14.297Z",
+  "projectRoot": "/root/work/adcode-app",
+  "structure": {
+    "hasPackageJson": true,
+    "hasTsConfig": false,
+    "hasClaudeConfig": true,
+    "hasClaudeFlow": true
+  },
+  "scannedAt": 1779159014297
+}

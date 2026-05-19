@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Adcode.me — Liquid Light base */
+body {
+  @apply antialiased;
+  background: #0C0818;
+  color: #E2E8F0;
+}

@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-05-19T02:54:17.435Z",
+  "mode": "headless",
+  "workerType": "optimize",
+  "model": "sonnet",
+  "durationMs": 3136,
+  "executionId": "optimize_1779159254299_qsg5ar",
+  "success": false,
+  "findings": {
+    "sections": [],
+    "codeBlocks": []
+  },
+  "rawOutputPreview": "Not logged in · Please run /login\n",
+  "rawOutputLength": 34
+}

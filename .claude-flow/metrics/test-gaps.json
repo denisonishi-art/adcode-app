@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-05-19T02:58:17.277Z",
+  "mode": "headless",
+  "workerType": "testgaps",
+  "model": "sonnet",
+  "durationMs": 2977,
+  "executionId": "testgaps_1779159494300_9324kx",
+  "success": false,
+  "findings": {
+    "sections": [],
+    "codeBlocks": []
+  },
+  "rawOutputPreview": "Not logged in · Please run /login\n",
+  "rawOutputLength": 34
+}
